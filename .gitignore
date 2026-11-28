@@ -1,0 +1,79 @@
+# =====================================================================
+#  EE552 project .gitignore
+#  Rule of thumb: commit what YOU wrote (RTL, testbenches, scripts,
+#  constraints) and the deliverables (reports, netlists, DEF/GDS/LEF).
+#  Do NOT commit tool databases, caches and large temporary files.
+# =====================================================================
+
+# ---- Technology libraries (shared on the server) --------------------
+libs/*
+!libs/README.md
+
+# ---- General ---------------------------------------------------------
+*~
+*.swp
+.DS_Store
+*.bak
+*.tmp
+nohup.out
+
+# ---- VCS / Verdi -----------------------------------------------------
+csrc/
+simv
+simv.daidir/
+*_simv
+*_simv.daidir/
+*.vdb/
+ucli.key
+vc_hdrs.h
+*.fsdb
+*.vpd
+*.vcd
+*.saif.gz
+DVEfiles/
+verdiLog/
+novas.*
+inter.fsdb
+urgReport/
+*.daidir/
+novas_dump.log
+vdCovLog/
+verdi_config_file
+
+# ---- Design Compiler -------------------------------------------------
+alib-*/
+WORK/
+work/
+*.mr
+*.pvl
+*.syn
+command.log
+filenames.log
+default.svf
+
+# ---- Formality -------------------------------------------------------
+FM_INFO/
+formality_svf/
+fm_shell_command*.log
+formality*.log
+
+# ---- PrimeTime / PrimePower ------------------------------------------
+pt_shell_command*.log
+pwr_shell_command*.log
+*_session/
+Synopsys_stack_trace_*.txt
+crte_*.txt
+
+# ---- IC Compiler II --------------------------------------------------
+*_lib/
+icc2/work/
+legalizer_debug_plots/
+icc2_command*.log
+icc2_output.txt
+CLIBs/
+
+# ---- Final package (zip is uploaded to FEeLS, not committed) ----
+final/*.zip
+
+# ---- Magic -----------------------------------------------------------
+*.ext
